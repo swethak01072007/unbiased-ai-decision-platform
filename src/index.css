@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-900: #1e3a8a;
+  
+  --color-violet-500: #8b5cf6;
+  --color-violet-600: #7c3aed;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased font-sans;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-lg border border-slate-200 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)];
+  }
+  .glass-button {
+    @apply bg-brand-600 hover:bg-brand-500 text-white font-medium py-2 px-6 rounded-xl transition duration-300 ease-in-out shadow-md shadow-brand-500/20 active:scale-95;
+  }
+  .glass-input {
+    @apply bg-white border border-slate-300 text-slate-900 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-transparent outline-none transition-all;
+  }
+}
